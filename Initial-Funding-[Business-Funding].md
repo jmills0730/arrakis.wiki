@@ -18,8 +18,8 @@ https://lending.sba.gov/lender-match/
 Tool should run whatever methodology it normally runs for loan approval to provide a list of values and their approval odd percentages with corresponding interest rate [ascend from optimal total fund value & interest rate & approval odds]
 
 
-Strategy for target loan amount
-Value - Justification - etc - etc
+//Loan Amount Value Request Strategy
+   Value - Justification - etc - etc
 
 
 
