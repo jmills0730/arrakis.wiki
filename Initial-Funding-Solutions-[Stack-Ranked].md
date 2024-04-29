@@ -8,9 +8,16 @@ Company Size:: 1
 
 __Funding justification is "not common" in this use case.__
 __Recommend finding a proven solution for determining this value {similar past use case}__
-??Cannot predict revenue without historical data -- find similar solution + tailor to your needs + have expert audit findings {provide solutions before submission}
+Identify a financial resource -- recommend doing your own analysis + have financial advisor perform analysis.
+Work together + compare notes with financial resource {push to maximize funding/provide predictive values - explanation}
+Grants more than likely apply to use case -- resource/self should identify grants -- utilize grant writing/submission process {click for link}
+
+------------------------------
+
+Cannot predict revenue without historical data -- find similar solution + tailor to your needs + have expert audit findings {provide solutions before submission}
 ??Identify all 'must-haves' from a procurement standpoint on day.01
 ??Target 'optimal' value for each funding resource -- ensures highest approval odds
+
 
 ++
 
@@ -39,3 +46,13 @@ __Recommend finding a proven solution for determining this value {similar past u
 
 
 -------
+
+**GRANT OPTIONS**
+1. XX - $XX
+2. XX - $XX
+
+-------
+
+
+------------------------------
+
