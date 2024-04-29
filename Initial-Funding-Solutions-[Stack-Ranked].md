@@ -56,7 +56,7 @@ Cannot predict revenue without historical data -- find similar solution + tailor
 
 -------
 
-**FEDERAL//STATE GRANTS**
+**GRANTS**
 --
  {federal//state level financial award}
 1. XX - $XX
