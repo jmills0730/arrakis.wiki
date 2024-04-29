@@ -4,8 +4,8 @@
 
 
 
-
-Wiki | Strategy Guide
+<br />
+**Wiki | Strategy Guide**
 <br />
 <br />
 <br />
