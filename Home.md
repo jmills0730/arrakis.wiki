@@ -5,9 +5,9 @@
 
 
 
-**WIKI
+**Wiki
 <br />
-STRATEGY GUIDE**
+Strategy Guide**
 <br />
 <br />
 <br />
