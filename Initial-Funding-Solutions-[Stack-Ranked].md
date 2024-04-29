@@ -36,7 +36,9 @@ Cannot predict revenue without historical data -- find similar solution + tailor
 
 -------
 
-**PUBLIC - {goverment}**
+**PUBLIC 
+- 
+{goverment}**
 1. XXXX - $XX - $XX
 2. XXXX - $XX - $XX
 
