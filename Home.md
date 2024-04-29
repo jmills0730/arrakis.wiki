@@ -6,9 +6,9 @@
 
 **WIKI // STRATEGY GUIDE**
 <br />
-_arrakis _
+//arrakis
 <br />
-_Business Launch + Development
+--Business Launch + Development
 
 * company::  arrakis -- 3PL Logistics -- Fulfillment Solution
 * time_range::  Day.01-Q2.2024 -- Present.Day
