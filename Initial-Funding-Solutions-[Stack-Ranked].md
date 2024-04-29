@@ -51,7 +51,7 @@ Cannot predict revenue without historical data -- find similar solution + tailor
 
 -------
 
-**GRANT OPTIONS**
+**FEDERAL//STATE GRANTS**
 1. XX - $XX
 2. XX - $XX
 
