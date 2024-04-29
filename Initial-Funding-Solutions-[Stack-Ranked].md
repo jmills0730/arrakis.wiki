@@ -28,6 +28,7 @@ Cannot predict revenue without historical data -- find similar solution + tailor
 -------
 
 **ALL**
+--
 1. XXXX - PUBLIC  - $XX - $XX
 2. XXXX - PRIVATE - $XX - $XX
 
@@ -38,7 +39,7 @@ Cannot predict revenue without historical data -- find similar solution + tailor
 
 **PUBLIC**
 --
-_ {goverment}_
+ {goverment}
 1. XXXX - $XX - $XX
 2. XXXX - $XX - $XX
 
