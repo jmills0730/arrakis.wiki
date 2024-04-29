@@ -7,10 +7,10 @@ Company Size:: 1
 
 
 __Funding justification is "not common" in this use case.__
-__Recommend finding a proven solution for determining this value {similar past use case}__
+__Recommend finding a proven solution for determining this value {similar past use case}.__
 Identify a financial resource -- recommend doing your own analysis + have financial advisor perform analysis.
-Work together + compare notes with financial resource {push to maximize funding/provide predictive values - explanation}
-Grants more than likely apply to use case -- resource/self should identify grants -- utilize grant writing/submission process {click for link}
+Work together + compare notes with financial resource {push to maximize funding/provide predictive values - explanation}.
+Grants more than likely apply to use case -- resource/self should identify grants -- utilize grant writing/submission process {click for link}.
 
 ------------------------------
 
