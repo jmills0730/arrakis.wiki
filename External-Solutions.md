@@ -25,7 +25,7 @@ Must identify external solutions for solvents to solutions that are NOT provided
 
 <br />
 
-4. Data Warehouse//Mining
+4. Data Warehouse//Cloud Solutions
  * Oracle {dw/server} - https://www.oracle.com/
  * RedHat {cloud app/data solution} - https://www.redhat.com/
  * a
