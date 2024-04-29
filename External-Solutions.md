@@ -1,4 +1,4 @@
-
+Must identify external solutions for solvents to solutions that are NOT provided internally {arrikas}
 
 
 1. Inventory Software 
