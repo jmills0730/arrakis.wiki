@@ -70,5 +70,8 @@ Cannot predict revenue without historical data -- find similar solution + tailor
 **STRATEGY - SBA | INITIAL STARTUP PHASE**
 --
  {SMALL BUSINESS ADMINISTRATION}
+-
+SBA is not clearly defined -- government resource to get startup//small business of the ground
+
 1. XX - $XX
 2. XX - $XX
