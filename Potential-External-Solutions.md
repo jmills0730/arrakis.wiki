@@ -1,21 +1,22 @@
 
-1. Customer2Business Communication
+
+
+1. Inventory Software 
+ * a
+ * a
+ * a
+
+<br />
+
+2. Transportation
+ * a
+ * a
+ * a
+
+<br />
+
+3. Customer2Business Communication
  * OneSignal - https://onesignal.com/
- * a
- * a
-
-<br />
-
-
-2. Inventory Software 
- * a
- * a
- * a
-
-<br />
-
-3. Transportation
- * a
  * a
  * a
 
