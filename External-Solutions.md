@@ -1,9 +1,12 @@
 Must identify external solutions for solvents to solutions that are NOT provided internally {arrikas}
 
 
+<br />
+
+
 1. Inventory Software 
  * a
- * a
+ * PackiYo {inventory software} - https://www.packiyo.com/wms/go
  * a
 
 <br />
@@ -22,9 +25,9 @@ Must identify external solutions for solvents to solutions that are NOT provided
 
 <br />
 
-4. XXXX
- * a
- * a
+4. Data Warehouse//Mining
+ * Oracle {dw/server} - https://www.oracle.com/
+ * RedHat {cloud app/data solution} - https://www.redhat.com/
  * a
 
 
