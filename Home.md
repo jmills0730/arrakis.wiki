@@ -4,7 +4,7 @@
 
 
 
-<br />
+
 **Wiki | Strategy Guide**
 <br />
 <br />
