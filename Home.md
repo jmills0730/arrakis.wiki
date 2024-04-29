@@ -8,7 +8,6 @@ Wiki for the Lifecycle of a Business>>
 
 * company::  arrakis -- 3PL Logistics -- Fulfillment Solution
 * time_range::  Day.01-Q2.2024 -- Present.Day
-
 />
 
 
