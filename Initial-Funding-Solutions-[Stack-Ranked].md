@@ -5,6 +5,7 @@ Business:: Logistics {supply chain}
 Initial Funding:: $0
 Company Size:: 1
 
+------------------------------
 
 __Funding justification is "not common" in this use case.__
 __Recommend finding a proven solution for determining this value {similar past use case}.__
