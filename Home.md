@@ -6,7 +6,7 @@
 
 **WIKI // STRATEGY GUIDE**
 <br />
-**arrakis** 
+_arrakis _
 <br />
 _Business Launch + Development
 
