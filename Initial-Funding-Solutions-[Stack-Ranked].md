@@ -6,7 +6,7 @@ Initial Funding:: $0
 Company Size:: 1
 
 
-__Funding justification is "not common" in this use case__
+__Funding justification is "not common" in this use case.__
 __Recommend finding a proven solution for determining this value {similar past use case}__
 ??Cannot predict revenue without historical data -- find similar solution + tailor to your needs + have expert audit findings {provide solutions before submission}
 ??Identify all 'must-haves' from a procurement standpoint on day.01
