@@ -67,7 +67,7 @@ Cannot predict revenue without historical data -- find similar solution + tailor
 
 ------------------------------
 
-**SBA STRATEGY | INITIAL STARTUP PHASE**
+**STRATEGY - SBA | INITIAL STARTUP PHASE**
 --
  {SMALL BUSINESS ADMINISTRATION}
 1. XX - $XX
