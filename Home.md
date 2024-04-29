@@ -4,7 +4,9 @@
 
 
 
-Wiki | **arrakis** 
+**WIKI // STRATEGY GUIDE**
+<br />
+**arrakis** 
 <br />
 _Business Launch + Development
 
