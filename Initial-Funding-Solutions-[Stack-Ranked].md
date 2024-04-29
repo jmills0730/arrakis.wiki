@@ -7,7 +7,7 @@ Company Size:: 1
 
 
 _Funding justification is "not common" in this use case_
-Recommend finding a proven solution for determining this value {similar past use case}
+_Recommend finding a proven solution for determining this value {similar past use case}_
 ??Cannot predict revenue without historical data -- find similar solution + tailor to your needs + have expert audit findings {provide solutions before submission}
 ??Identify all 'must-haves' from a procurement standpoint on day.01
 ??Target 'optimal' value for each funding resource -- ensures highest approval odds
