@@ -1,6 +1,6 @@
 
 1. Customer2business Communication | OneSignal 
-* * https://onesignal.com/
+* https://onesignal.com/
 
 
 <br />
