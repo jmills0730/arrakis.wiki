@@ -11,7 +11,8 @@ Wiki for the Lifecycle of a Business>>
 
 
 The purpose of this wiki is to provide you with a 'strategy guide' OR 'walk-through' of the company from the beginning of its lifecycle to present day.
-
+<br />
+<br />
 
 The goal is to document every step of the business lifecycle for arrakis {company}. 
 <br />
