@@ -8,6 +8,7 @@ Must identify external solutions for solvents to solutions that are NOT provided
  * a
  * PackiYo {inventory software} - https://www.packiyo.com/wms/go
  * a
+ * a
 
 <br />
 
@@ -28,6 +29,8 @@ Must identify external solutions for solvents to solutions that are NOT provided
 4. Data Warehouse//Cloud Solutions
  * Oracle {dw/server} - https://www.oracle.com/
  * RedHat {cloud app/data solution} - https://www.redhat.com/
+ * a
+ * a
  * a
 
 
